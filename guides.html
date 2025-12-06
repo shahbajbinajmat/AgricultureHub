@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Farming Guides – AgriInfoHub</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark bg-success">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">AgriInfoHub</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavGuides">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNavGuides">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="guides.html">Farming Guides</a></li>
+          <li class="nav-item"><a class="nav-link" href="crops.html">Crop Details</a></li>
+          <li class="nav-item"><a class="nav-link" href="pests.html">Pest Control</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+   <header class="hero-section text-center">
+    <div class="container">
+      <h1 class="display-5 fw-bold">Farming Guides</h1>
+      <p class="lead">Discover an extensive collection of farming practices, techniques and methodologies organized by crop type, season and method.</p>
+    </div>
+  </header>
+
+  <main class="container py-5">
+    <div class="row mb-4">
+      <div class="col-md-4">
+        <label for="categorySelect" class="form-label">Filter by category:</label>
+        <select class="form-select" id="categorySelect">
+          <option value="all" selected>All</option>
+          <option value="grains">Grains</option>
+          <option value="fruits">Fruits</option>
+          <option value="vegetables">Vegetables</option>
+          <option value="cash‑crops">Cash Crops</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="row g-4" id="guideList">
+      <div class="col-md-4" data-category="grains">
+        <div class="card h-100">
+          <img src="images/feature (1).jpg" class="card-img-top" alt="Grain Farming Guide">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Grain Farming 101</h5>
+            <p class="card-text">A beginner’s guide to grain cultivation, soil prep, seeding & harvest.</p>
+            <a href="#" class="btn btn-outline-success mt-auto">Read More</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4" data-category="grains">
+        <div class="card h-100">
+          <img src="images/feature (2).jpg" class="card-img-top" alt="Grain Farming Guide">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Grain Farming 101</h5>
+            <p class="card-text">A beginner’s guide to grain cultivation, soil prep, seeding & harvest.</p>
+            <a href="#" class="btn btn-outline-success mt-auto">Read More</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4" data-category="grains">
+        <div class="card h-100">
+          <img src="images/feature (3).jpg" class="card-img-top" alt="Grain Farming Guide">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Grain Farming 101</h5>
+            <p class="card-text">A beginner’s guide to grain cultivation, soil prep, seeding & harvest.</p>
+            <a href="#" class="btn btn-outline-success mt-auto">Read More</a>
+          </div>
+        </div>
+      </div>
+      <!-- Add more guide cards similarly -->
+    </div>
+  </main>
+
+  <footer class="bg-success text-white text-center py-4">
+    <div class="container">
+      <p class="mb-0">&copy; 2025 Agricultural Information Hub. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,93 @@
+/* ------------------------------
+   GLOBAL CARD & IMAGE STYLE
+--------------------------------*/
+.card {
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    transition: 0.3s ease-in-out;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+
+.card-img-top {
+    height: 180px;            /* Image size (adjust as needed) */
+    object-fit: cover;        /* Maintain crop nicely */
+    width: 100%;
+}
+
+/* ------------------------------
+   GRID LAYOUT (RESPONSIVE)
+--------------------------------*/
+section .card {
+    margin-bottom: 30px;
+}
+
+#grains .card,
+#fruits .card,
+#vegetables .card,
+#cash-crops .card {
+    width: 100%;
+}
+
+/* 3 columns on large screens */
+@media (min-width: 992px) {
+    #grains .card,
+    #fruits .card,
+    #vegetables .card,
+    #cash-crops .card {
+        width: 32%;
+        display: inline-block;
+        vertical-align: top;
+        margin-right: 1%;
+    }
+
+    #grains .card:nth-child(3n),
+    #fruits .card:nth-child(3n),
+    #vegetables .card:nth-child(3n),
+    #cash-crops .card:nth-child(3n) {
+        margin-right: 0;
+    }
+}
+
+/* 2 columns on tablets */
+@media (min-width: 576px) and (max-width: 991px) {
+    #grains .card,
+    #fruits .card,
+    #vegetables .card,
+    #cash-crops .card {
+        width: 48%;
+        display: inline-block;
+        margin-right: 2%;
+    }
+
+    #grains .card:nth-child(2n),
+    #fruits .card:nth-child(2n),
+    #vegetables .card:nth-child(2n),
+    #cash-crops .card:nth-child(2n) {
+        margin-right: 0;
+    }
+}
+
+/* 1 column on mobile */
+@media (max-width: 575px) {
+    #grains .card,
+    #fruits .card,
+    #vegetables .card,
+    #cash-crops .card {
+        width: 100%;
+    }
+}
+
+/* ------------------------------
+   HERO SECTION IMPROVED
+--------------------------------*/
+.hero-section {
+    background: url("images/hero.jpg") center/cover no-repeat;
+    padding: 100px 0;
+    color: #fff;
+    text-shadow: 1px 1px 4px rgba(0,0,0,0.7);
+}
